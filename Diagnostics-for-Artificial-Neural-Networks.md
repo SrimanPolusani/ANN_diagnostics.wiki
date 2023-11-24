@@ -1,5 +1,5 @@
 # Description
-This project aims to identify the optimal architecture among three artificial neural network (ANN) configurations for the given dataset. Rectified Linear Unit (ReLU) activation is used in each neuron of the dense layer, while linear activation in the output layer in all three architectures. The program builds and trains each model for 300 epochs using the training data. Mean Squared Error (MSE) is computed for both training and cross-verification data in order to finalize a model. The chosen model undergoes additional testing, comparing cross-verification MSE and test MSE. The results for all three models are given below.
+This project aims to identify the optimal architecture among three artificial neural network (ANN) configurations for the given dataset. Rectified Linear Unit (ReLU) activation is used in each neuron of the dense layer, while linear activation is used in the output layer in all three architectures. The program builds and trains each model for 300 epochs using the training data. Mean Squared Error (MSE) is computed for both training and cross-verification data in order to finalize a model. The chosen model undergoes additional testing, comparing cross-verification MSE and test MSE. The results for all three models are given below.
 
 # Tools Used
 * Frameworks & Modules: TensorFlow, Keras, Scikit-learn and NumPy
